@@ -1,0 +1,27 @@
+# Виртуальные окружения и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Секреты и переменные окружения (никогда не коммитить пароли и ключи)
+.env
+.env.*
+!.env.example
+
+# Локальные базы данных и временные файлы
+*.db
+*.sqlite3
+*.log
+
+# IDE и системные файлы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
